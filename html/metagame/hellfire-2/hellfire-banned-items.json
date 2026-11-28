@@ -4,6 +4,10 @@
     "observations": "Charizard's Mega-Y form is not allowed."
   },
   {
+    "name": "Tyranitarite",
+    "observations": "Tyranitar's Mega form is not allowed."
+  },
+  {
     "name": "Red Orb",
     "observations": "Groudon's Primal form is not allowed."
   },
@@ -22,13 +26,5 @@
   {
     "name": "Froslassite",
     "observations": "Froslass's Mega form is not allowed."
-  },
-  {
-    "name": "Magearnite",
-    "observations": "Magearna's Mega form is not allowed."
-  },
-  {
-    "name": "Heatranite",
-    "observations": "Heatran's Mega form is not allowed."
   }
 ]

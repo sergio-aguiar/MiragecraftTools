@@ -153,7 +153,7 @@
   },
   {
     "name": "Tyranitar",
-    "observations": ""
+    "observations": "This pokémon is not allowed to have the Sand Stream ability. This pokémon is not allowed to mega evolve."
   },
   {
     "name": "Ho-Oh",
@@ -297,7 +297,7 @@
   },
   {
     "name": "Hippowdon",
-    "observations": ""
+    "observations": "This pokémon is not allowed to have the Sand Stream ability."
   },
   {
     "name": "Toxicroak",
@@ -333,7 +333,7 @@
   },
   {
     "name": "Heatran",
-    "observations": "This pokémon is not allowed to mega evolve."
+    "observations": ""
   },
   {
     "name": "Victini",
@@ -601,7 +601,7 @@
   },
   {
     "name": "Magearna",
-    "observations": "This pokémon is not allowed to mega evolve."
+    "observations": ""
   },
   {
     "name": "Marshadow",
@@ -741,6 +741,10 @@
   },
   {
     "name": "Scovillain",
+    "observations": ""
+  },
+  {
+    "name": "Tinkaton",
     "observations": ""
   },
   {
